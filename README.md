@@ -19,6 +19,7 @@ The organizing principle is **traceability from question to claim**: a scientifi
 | Find peer-reviewed foundations and authoritative standards | [Literature and standards matrix](#literature-and-standards-matrix) |
 | Clean and reconcile repositories safely | [Repository cleanup and reconciliation policy](docs/repository-cleanup-and-reconciliation-policy.md) |
 | Adopt quality gates immediately | [Acceptance checklist](#acceptance-checklist) |
+| Apply OpenSSF to a public repository | [OpenSSF security baseline guide](docs/OPENSSF_SECURITY_BASELINE.md) |
 
 ## The integrated research-to-release workflow
 
